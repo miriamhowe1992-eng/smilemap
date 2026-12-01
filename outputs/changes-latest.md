@@ -1,5 +1,5 @@
-# Nightly NHS changes (2026-11-30T01:48:16.894Z)
-Last run (UK time): 30/11/2026, 01:48:16
+# Nightly NHS changes (2026-12-01T09:15:22.217Z)
+Last run (UK time): 01/12/2026, 09:15:22
 
 **New practices:** 0
 **Removed practices:** 0
