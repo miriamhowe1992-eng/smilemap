@@ -1,5 +1,5 @@
-# Nightly NHS changes (2027-01-01T01:12:38.482Z)
-Last run (UK time): 01/01/2027, 01:12:38
+# Nightly NHS changes (2027-01-02T01:05:02.842Z)
+Last run (UK time): 02/01/2027, 01:05:02
 
 **New practices:** 0
 **Removed practices:** 0
